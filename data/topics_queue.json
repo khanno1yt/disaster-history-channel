@@ -1,9 +1,23 @@
 {
   "queue": [
-    "The Collapse of the Kemper Arena Roof (1979) - a design flaw in a bolted connection leading to a major roof collapse",
     "The Sinking of the Wahine (1968) - a roll-on roll-off ferry capsizing in Wellington Harbour during a severe storm",
     "The Battersea Park Funfair Disaster (1972) - a roller coaster mechanical failure and inadequate safety inspections",
-    "The Sunshine Mine Disaster (1972) - an underground fire and a flawed ventilation system"
+    "The Sunshine Mine Disaster (1972) - an underground fire and a flawed ventilation system",
+    "The Pepcon Disaster (1988) - an ammonium perchlorate manufacturing plant fire and catastrophic explosion sequence",
+    "The USS Pueblo Incident (1968) - cryptographic security failure and intelligence ship capture",
+    "The SS Central America Sinking (1857) - a hurricane, structural hull vulnerabilities, and maritime financial panic",
+    "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities",
+    "The Silver Bridge Collapse (1967) - eyebar fatigue failure and the birth of modern bridge inspection standards",
+    "The MGM Grand Hotel Fire (1980) - inadequate smoke control systems, toxic interior materials, and egress failures",
+    "The Westray Mine Disaster (1992) - methane gas accumulation, regulatory oversight failure, and underground safety breaches",
+    "The Air France Flight 4590 Crash (2000) - runway debris tire puncture, fuel tank shockwave, and supersonic Concorde retirement",
+    "The Point Pleasant Bridge Collapse (1967) - hidden internal fatigue cracks in a unique eyebar suspension design",
+    "The Kingston Fossil Plant Coal Sludge Spill (2008) - structural failure of an unlined ash retention dike and geotechnical oversight",
+    "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade",
+    "The Hyatt Regency Walkway Collapse (1981) - a critical rod connection redesign that doubled load forces",
+    "The British Airtours Flight 28M (1985) - uncontained engine failure, cabin material toxicity, and evacuation bottlenecks",
+    "The Chernobyl Power Plant Turbine Test (1986) - operator procedure violations combined with positive void coefficient flaws",
+    "The Marine Sulphur Queen Disappearance (1963) - structural modification stress and catastrophic mid-ocean cargo vessel break-up"
   ],
   "used": [
     "Tenerife Airport Disaster (1977) - two 747s collide on the runway",
@@ -206,6 +220,7 @@
     "The Collapse of the Dee Bridge (1847) - a cast iron bridge failure under a passenger train due to structural fatigue",
     "The Cleveland Clinic Fire (1929) - nitrocellulose X-ray film storage and a toxic smoke disaster in a hospital",
     "The Sinking of the USS Thresher (1963) - a submarine loss due to a piping failure during deep-diving tests",
-    "The San Juanico Disaster (1984) - a series of massive liquid petroleum gas explosions in a crowded area"
+    "The San Juanico Disaster (1984) - a series of massive liquid petroleum gas explosions in a crowded area",
+    "The Collapse of the Kemper Arena Roof (1979) - a design flaw in a bolted connection leading to a major roof collapse"
   ]
 }
