@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Westray Mine Disaster (1992) - methane gas accumulation, regulatory oversight failure, and underground safety breaches",
     "The Air France Flight 4590 Crash (2000) - runway debris tire puncture, fuel tank shockwave, and supersonic Concorde retirement",
     "The Point Pleasant Bridge Collapse (1967) - hidden internal fatigue cracks in a unique eyebar suspension design",
     "The Kingston Fossil Plant Coal Sludge Spill (2008) - structural failure of an unlined ash retention dike and geotechnical oversight",
@@ -221,6 +220,7 @@
     "The SS Central America Sinking (1857) - a hurricane, structural hull vulnerabilities, and maritime financial panic",
     "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities",
     "The Silver Bridge Collapse (1967) - eyebar fatigue failure and the birth of modern bridge inspection standards",
-    "The MGM Grand Hotel Fire (1980) - inadequate smoke control systems, toxic interior materials, and egress failures"
+    "The MGM Grand Hotel Fire (1980) - inadequate smoke control systems, toxic interior materials, and egress failures",
+    "The Westray Mine Disaster (1992) - methane gas accumulation, regulatory oversight failure, and underground safety breaches"
   ]
 }
