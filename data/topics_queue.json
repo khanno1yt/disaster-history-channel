@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade",
     "The Hyatt Regency Walkway Collapse (1981) - a critical rod connection redesign that doubled load forces",
     "The British Airtours Flight 28M (1985) - uncontained engine failure, cabin material toxicity, and evacuation bottlenecks",
     "The Chernobyl Power Plant Turbine Test (1986) - operator procedure violations combined with positive void coefficient flaws",
@@ -221,6 +220,7 @@
     "The Westray Mine Disaster (1992) - methane gas accumulation, regulatory oversight failure, and underground safety breaches",
     "The Air France Flight 4590 Crash (2000) - runway debris tire puncture, fuel tank shockwave, and supersonic Concorde retirement",
     "The Point Pleasant Bridge Collapse (1967) - hidden internal fatigue cracks in a unique eyebar suspension design",
-    "The Kingston Fossil Plant Coal Sludge Spill (2008) - structural failure of an unlined ash retention dike and geotechnical oversight"
+    "The Kingston Fossil Plant Coal Sludge Spill (2008) - structural failure of an unlined ash retention dike and geotechnical oversight",
+    "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade"
   ]
 }
