@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Marine Sulphur Queen Disappearance (1963) - structural modification stress and catastrophic mid-ocean cargo vessel break-up",
     "The Silver Bridge Collapse (1967) - eyebar fatigue failure and the birth of modern bridge inspection standards",
     "The MGM Grand Hotel Fire (1980) - inadequate smoke control systems, toxic interior materials, and egress failures",
     "The Westray Mine Disaster (1992) - methane gas accumulation, regulatory oversight failure, and underground safety breaches",
@@ -236,6 +235,7 @@
     "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade",
     "The Hyatt Regency Walkway Collapse (1981) - a critical rod connection redesign that doubled load forces",
     "The British Airtours Flight 28M (1985) - uncontained engine failure, cabin material toxicity, and evacuation bottlenecks",
-    "The Chernobyl Power Plant Turbine Test (1986) - operator procedure violations combined with positive void coefficient flaws"
+    "The Chernobyl Power Plant Turbine Test (1986) - operator procedure violations combined with positive void coefficient flaws",
+    "The Marine Sulphur Queen Disappearance (1963) - structural modification stress and catastrophic mid-ocean cargo vessel break-up"
   ]
 }
