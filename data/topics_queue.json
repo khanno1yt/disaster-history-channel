@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Pepcon Disaster (1988) - an ammonium perchlorate manufacturing plant fire and catastrophic explosion sequence",
     "The USS Pueblo Incident (1968) - cryptographic security failure and intelligence ship capture",
     "The SS Central America Sinking (1857) - a hurricane, structural hull vulnerabilities, and maritime financial panic",
     "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities",
@@ -236,6 +235,7 @@
     "The Westray Mine Disaster (1992) - methane gas accumulation, regulatory oversight failure, and underground safety breaches",
     "The Air France Flight 4590 Crash (2000) - runway debris tire puncture, fuel tank shockwave, and supersonic Concorde retirement",
     "The Kingston Fossil Plant Coal Sludge Spill (2008) - structural failure of an unlined ash retention dike and geotechnical oversight",
-    "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade"
+    "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade",
+    "The Pepcon Disaster (1988) - an ammonium perchlorate manufacturing plant fire and catastrophic explosion sequence"
   ]
 }
