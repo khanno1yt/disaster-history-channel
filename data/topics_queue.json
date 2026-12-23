@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities",
     "The Cleveland Clinic Fire (1929) - nitrocellulose X-ray film storage and a toxic smoke disaster in a hospital",
     "The San Juanico Disaster (1984) - a series of massive liquid petroleum gas explosions in a crowded area",
     "The Kemper Arena Roof Collapse (1979) - a design flaw in a bolted connection leading to a major roof failure",
@@ -236,6 +235,7 @@
     "The Banqiao Dam Failure (1975) - extreme rainfall, communication breakdowns, and catastrophic dam cascade",
     "The Pepcon Disaster (1988) - an ammonium perchlorate manufacturing plant fire and catastrophic explosion sequence",
     "The USS Pueblo Incident (1968) - cryptographic security failure and intelligence ship capture",
-    "The SS Central America Sinking (1857) - a hurricane, structural hull vulnerabilities, and maritime financial panic"
+    "The SS Central America Sinking (1857) - a hurricane, structural hull vulnerabilities, and maritime financial panic",
+    "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities"
   ]
 }
