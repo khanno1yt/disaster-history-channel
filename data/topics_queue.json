@@ -1,9 +1,23 @@
 {
   "queue": [
-    "The San Juanico Disaster (1984) - a series of massive liquid petroleum gas explosions in a crowded area",
     "The Kemper Arena Roof Collapse (1979) - a design flaw in a bolted connection leading to a major roof failure",
     "The Sinking of the Wahine (1968) - a roll-on roll-off ferry capsizing in Wellington Harbour during a severe storm",
-    "The Battersea Park Funfair Disaster (1972) - a roller coaster mechanical failure and inadequate safety inspections"
+    "The Battersea Park Funfair Disaster (1972) - a roller coaster mechanical failure and inadequate safety inspections",
+    "The Malpasset Dam Failure (1959) - a thin-arch concrete dam collapse driven by unrecognized geological faults and rock mechanics",
+    "The SS Yarmouth Castle Fire (1965) - flammable interior materials and a lack of sprinkler systems leading to a deadly cruise ship disaster",
+    "The Bopal Laboratory Reactor Incident (1959) - a criticality excursion at an early nuclear research facility and the lessons learned in early safety protocols",
+    "The aviation mystery of British South American Airways Star Dust (1947) - navigational confusion, extreme jet stream winds, and Morse code decryption errors",
+    "The Whamples Railway Derailment (1915) - signalman fatigue and outdated block signaling instrumentation leading to multiple train collisions",
+    "The USS Scorpion Sinking (1968) - acoustic torpedo malfunction, hull collapse dynamics, and Cold War submarine mystery resolution",
+    "The 1951 Easington Colliery Disaster - methane accumulation, sparking electrical equipment, and ventilation design flaws in underground mining",
+    "The 1965 Ouray Avalanche - structural vulnerabilities of mountain-side industrial facilities under extreme winter weather loads",
+    "The 1978 200 West Street Construction Collapse - concrete curing failure and premature removal of formwork supports in high-rise construction",
+    "The 1958 Centralia Mine Fire - abandoned coal seam ignition and the failure of early municipal intervention to contain subsurface burns",
+    "The 1969 West Coast Offshore Oil Blowout - Platform A drilling mud miscalculation and casing design limitations in the Santa Barbara Channel",
+    "The 1957 Port Chicago Ammo Loading Inquiries - unstandardized munitions handling procedures and the precursor safety reforms before the Texas City blast",
+    "The 1944 Lackawanna Steel Mill Explosion - molten pig iron interactions with moisture and slag pocket physics in heavy industrial metallurgy",
+    "The 1971 San Fernando Earthquake - bridge column shear failure and the retrofitting revolution for highway overpasses in seismic zones",
+    "The 1962 Hells Gate Bridge Construction Collapse - crane boom buckling and load distribution errors during massive cantilever steel erection"
   ],
   "used": [
     "Tenerife Airport Disaster (1977) - two 747s collide on the runway",
@@ -236,6 +250,7 @@
     "The USS Pueblo Incident (1968) - cryptographic security failure and intelligence ship capture",
     "The SS Central America Sinking (1857) - a hurricane, structural hull vulnerabilities, and maritime financial panic",
     "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities",
-    "The Cleveland Clinic Fire (1929) - nitrocellulose X-ray film storage and a toxic smoke disaster in a hospital"
+    "The Cleveland Clinic Fire (1929) - nitrocellulose X-ray film storage and a toxic smoke disaster in a hospital",
+    "The San Juanico Disaster (1984) - a series of massive liquid petroleum gas explosions in a crowded area"
   ]
 }
