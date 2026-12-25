@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Sinking of the Wahine (1968) - a roll-on roll-off ferry capsizing in Wellington Harbour during a severe storm",
     "The Battersea Park Funfair Disaster (1972) - a roller coaster mechanical failure and inadequate safety inspections",
     "The Malpasset Dam Failure (1959) - a thin-arch concrete dam collapse driven by unrecognized geological faults and rock mechanics",
     "The SS Yarmouth Castle Fire (1965) - flammable interior materials and a lack of sprinkler systems leading to a deadly cruise ship disaster",
@@ -251,6 +250,7 @@
     "The Los Angeles Aqueduct Dynamiting (1910) - sabotage and civil engineering infrastructure vulnerabilities",
     "The Cleveland Clinic Fire (1929) - nitrocellulose X-ray film storage and a toxic smoke disaster in a hospital",
     "The San Juanico Disaster (1984) - a series of massive liquid petroleum gas explosions in a crowded area",
-    "The Kemper Arena Roof Collapse (1979) - a design flaw in a bolted connection leading to a major roof failure"
+    "The Kemper Arena Roof Collapse (1979) - a design flaw in a bolted connection leading to a major roof failure",
+    "The Sinking of the Wahine (1968) - a roll-on roll-off ferry capsizing in Wellington Harbour during a severe storm"
   ]
 }
