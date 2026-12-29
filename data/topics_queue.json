@@ -1,6 +1,5 @@
 {
   "queue": [
-    "The Whamples Railway Derailment (1915) - signalman fatigue and outdated block signaling instrumentation leading to multiple train collisions",
     "The USS Scorpion Sinking (1968) - acoustic torpedo malfunction, hull collapse dynamics, and Cold War submarine mystery resolution",
     "The 1951 Easington Colliery Disaster - methane accumulation, sparking electrical equipment, and ventilation design flaws in underground mining",
     "The 1965 Ouray Avalanche - structural vulnerabilities of mountain-side industrial facilities under extreme winter weather loads",
@@ -251,6 +250,7 @@
     "The Malpasset Dam Failure (1959) - a thin-arch concrete dam collapse driven by unrecognized geological faults and rock mechanics",
     "The SS Yarmouth Castle Fire (1965) - flammable interior materials and a lack of sprinkler systems leading to a deadly cruise ship disaster",
     "The Bopal Laboratory Reactor Incident (1959) - a criticality excursion at an early nuclear research facility and the lessons learned in early safety protocols",
-    "The aviation mystery of British South American Airways Star Dust (1947) - navigational confusion, extreme jet stream winds, and Morse code decryption errors"
+    "The aviation mystery of British South American Airways Star Dust (1947) - navigational confusion, extreme jet stream winds, and Morse code decryption errors",
+    "The Whamples Railway Derailment (1915) - signalman fatigue and outdated block signaling instrumentation leading to multiple train collisions"
   ]
 }
