@@ -1,9 +1,23 @@
 {
   "queue": [
-    "The 1957 Port Chicago Ammo Loading Inquiries - unstandardized munitions handling procedures and the precursor safety reforms before the Texas City blast",
     "The 1944 Lackawanna Steel Mill Explosion - molten pig iron interactions with moisture and slag pocket physics in heavy industrial metallurgy",
     "The 1971 San Fernando Earthquake - bridge column shear failure and the retrofitting revolution for highway overpasses in seismic zones",
-    "The 1962 Hells Gate Bridge Construction Collapse - crane boom buckling and load distribution errors during massive cantilever steel erection"
+    "The 1962 Hells Gate Bridge Construction Collapse - crane boom buckling and load distribution errors during massive cantilever steel erection",
+    "The 1965 Yuba City Bus Crash - steering linkage mechanical fatigue and the evolution of school bus safety design",
+    "The 1970 Apollo 13 Oxygen Tank Explosion - Teflon insulation failure and electrical shorting in high-pressure cryogenic systems",
+    "The 1956 Grand Canyon Mid-Air Collision - air traffic control limitations and visual flight rules in uncontrolled airspace",
+    "The 1977 Dan-Air Flight 1905 Crash - structural fatigue in a Boeing 707 horizontal stabilizer and maintenance inspection gaps",
+    "The 1963 Loss of USS Thresher - silver-brazed high-pressure pipe joint failure and rapid flooding during deep submergence",
+    "The 1982 Air Florida Flight 90 - engine pressure ratio sensor icing and aerodynamic stall during winter operations",
+    "The 1989 United Airlines Flight 232 - uncontained fan disk disintegration and total loss of hydraulic flight controls",
+    "The 1991 USAir Flight 1493 - runway confusion, air traffic controller multitasking overload, and conflicting local instructions",
+    "The 1974 Turkish Airlines Flight 981 - cargo door locking mechanism design flaws and explosive decompression floor collapse",
+    "The 1985 Japan Air Lines Flight 123 - improper pressure bulkhead repair leading to catastrophic vertical stabilizer loss",
+    "The 1996 ValuJet Flight 592 - unauthorized transport of oxygen generators in a cargo hold and uncontained thermal runaway",
+    "The 1978 Pacific Southwest Airlines Flight 182 - visual acquisition failure and blind spots in high-wing versus low-wing aircraft collision geometry",
+    "The 1967 Melbourne Kings Bridge Collapse - brittle fracture of high-tensile steel girders under low-temperature service conditions",
+    "The 1984 Bechtel Cooling Tower Scaffold Collapse - formwork connection failure and construction loading sequencing errors",
+    "The 1966 Aberfan Coal Tip Slide - saturated colliery spoil liquefaction and the failure of regulatory oversight on industrial waste"
   ],
   "used": [
     "Tenerife Airport Disaster (1977) - two 747s collide on the runway",
@@ -251,6 +265,7 @@
     "The 1965 Ouray Avalanche - structural vulnerabilities of mountain-side industrial facilities under extreme winter weather loads",
     "The 1978 200 West Street Construction Collapse - concrete curing failure and premature removal of formwork supports in high-rise construction",
     "The 1958 Centralia Mine Fire - abandoned coal seam ignition and the failure of early municipal intervention to contain subsurface burns",
-    "The 1969 West Coast Offshore Oil Blowout - Platform A drilling mud miscalculation and casing design limitations in the Santa Barbara Channel"
+    "The 1969 West Coast Offshore Oil Blowout - Platform A drilling mud miscalculation and casing design limitations in the Santa Barbara Channel",
+    "The 1957 Port Chicago Ammo Loading Inquiries - unstandardized munitions handling procedures and the precursor safety reforms before the Texas City blast"
   ]
 }
